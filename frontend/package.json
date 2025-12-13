@@ -52,7 +52,7 @@
     "date-fns": "^4.1.0",
     "embla-carousel-react": "^8.6.0",
     "input-otp": "^1.4.2",
-    "lucide-react": "^0.555.0",
+    "lucide-react": "^0.559.0",
     "next-themes": "^0.4.6",
     "react": "^19.2.0",
     "react-day-picker": "^9.11.1",
@@ -70,7 +70,7 @@
   },
   "devDependencies": {
     "@eslint/js": "^9.38.0",
-    "@hey-api/openapi-ts": "0.88.0",
+    "@hey-api/openapi-ts": "0.88.2",
     "@tailwindcss/typography": "^0.5.19",
     "@tailwindcss/vite": "^4.1.15",
     "@types/node": "^24.9.1",
